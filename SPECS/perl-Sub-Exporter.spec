@@ -10,7 +10,7 @@
 
 Name:		perl-Sub-Exporter
 Version:	0.987
-Release:	15%{?dist}
+Release:	16%{?dist}
 Summary:	Sophisticated exporter for custom-built routines
 License:	GPL+ or Artistic
 URL:		https://metacpan.org/release/Sub-Exporter
@@ -102,6 +102,9 @@ make test TEST_FILES="$(echo $(find xt/ -name '*.t'))"
 %{_mandir}/man3/Sub::Exporter::Util.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 0.987-16
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Apr 12 2018 Paul Howarth <paul@city-fan.org> - 0.987-15
 - Drop some support for older distributions
   - Drop BuildRoot: and Group: tags
